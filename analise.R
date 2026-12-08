@@ -1,4 +1,4 @@
-# Projeto 03 — Retorno, risco e drawdown de índices europeus (1991–1998)
+# Retorno, risco e drawdown de índices europeus (1991–1998)
 # Dados: EuStockMarkets (base R, sem download). Índices diários: DAX, SMI, CAC, FTSE.
 data(EuStockMarkets)
 precos <- as.data.frame(EuStockMarkets)
